@@ -156,7 +156,7 @@ uvicorn==0.38.0
 vector-quantize-pytorch==1.17.8
 wcwidth==0.2.14
 websockets==15.0.1
-xgrammar==0.1.28
+xgrammar==0.1.32
 xxhash==3.6.0
 yapf==0.43.0
 yarl==1.22.0
