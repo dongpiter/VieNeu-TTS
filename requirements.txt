@@ -78,7 +78,7 @@ omegaconf==2.3.0
 onnxruntime==1.23.2
 openai==2.12.0
 openai-harmony==0.0.8
-orjson==3.11.4
+orjson==3.13.0
 packaging==25.0
 pandas==2.3.3
 partial-json-parser==0.2.1.1.post7
